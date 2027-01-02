@@ -251,6 +251,7 @@ p {
 
 .subscribe {
   position: relative;
+  scroll-margin-top: 15rem;
   flex-shrink: 0;
   margin-left: auto;
   color: var(--secondary);
@@ -313,6 +314,21 @@ p {
   flex-shrink: 0;
   border-color: var(--ink);
   cursor: pointer;
+}
+
+.subscribe-fields button:disabled {
+  color: var(--secondary);
+  cursor: wait;
+}
+
+.subscribe-form [role="status"]:not(:empty),
+.subscribe-alternative {
+  margin: 0.625rem 0 0;
+  font-size: 0.9375rem;
+}
+
+.subscribe-alternative {
+  color: var(--secondary);
 }
 
 .subscribe-honeypot {
